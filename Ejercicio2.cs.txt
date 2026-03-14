@@ -1,0 +1,17 @@
+class Programa
+{
+    static void Main()
+    {
+  Console.Write("Escribe un número: ");
+        int num = int.Parse(Console.ReadLine());
+for (int contador = 2; contador <= num; contador++)
+        {if (num == contador)
+{Console.WriteLine("El número es primo");
+                break;
+            }
+
+            if (num % contador == 0)
+            {
+                Console.WriteLine("El número no es primo");
+                break;
+            } } }  }

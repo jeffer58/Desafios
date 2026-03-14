@@ -1,0 +1,28 @@
+using System;
+class Programa
+{static void Main()
+    {double total = 0;
+        int contador = 0;
+        Console.WriteLine("Escribe las notas del estudiante (1 a 10). Escribe fin para terminar.");
+        string dato = Console.ReadLine();
+ while (dato != "fin")
+        {
+            double calificacion;
+            if (double.TryParse(dato, out calificacion))
+            { if (calificacion >= 1 && calificacion <= 10)
+                {
+                    total += calificacion;  contador++; }
+                else
+                {
+                    Console.WriteLine("La nota debe ser entre 1 y 10");
+                }
+            }   else
+            {
+                Console.WriteLine("Valor incorrecto");}
+            Console.Write("Nota: ");
+            dato = Console.ReadLine();
+        } if (contador > 0)
+        {
+                 double promedio = total / contador;
+  Console.WriteLine("El promedio del alumno es: " + promedio);
+        }}}

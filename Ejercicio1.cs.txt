@@ -1,0 +1,16 @@
+using System;
+
+class Progra
+{
+ static void Main()
+    {Console.WriteLine("Mostrar numeros");
+        Console.Write("Escribe un numero: ");
+        int num = int.Parse(Console.ReadLine());
+                    int contador = 1;
+         while (contador <= num)
+{ if (contador % 2 != 0)
+            {contador = contador + 1;
+                continue; }
+ Console.WriteLine(contador);
+            contador = contador + 1;
+        }}}
